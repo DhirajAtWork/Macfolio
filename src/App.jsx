@@ -1,10 +1,11 @@
-import Navbar from "#components/Navbar"
+import {Navbar,Welcome} from "#components"
 
 const App = () => {
   return (
     <div>
       <main>
         <Navbar />
+        <Welcome />
       </main>
     </div>
   )
